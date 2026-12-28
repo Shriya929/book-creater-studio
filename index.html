@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StoryWorld Studio 📚</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>📚 StoryWorld Studio</h1>
+  <p>Your imagination. Your story. Your book. 💗</p>
+</header>
+
+<main>
+  <section class="welcome">
+    <h2>Welcome, little storyteller! 🌸</h2>
+    <p>Every great adventure begins with a single word.</p>
+    <button onclick="createBook()">＋ Create a New Book</button>
+  </section>
+
+  <h2 class="section-title">Your Creative Studios ✨</h2>
+
+  <section class="studio-grid">
+    <div class="studio-card" onclick="openStudio('cover')">
+      <span>📕</span>
+      <h3>Cover Creator</h3>
+      <p>Design a beautiful book cover.</p>
+    </div>
+
+    <div class="studio-card" onclick="openStudio('writer')">
+      <span>✍️</span>
+      <h3>Story Writer</h3>
+      <p>Write your own chapters.</p>
+    </div>
+
+    <div class="studio-card" onclick="openStudio('illustration')">
+      <span>🎨</span>
+      <h3>Illustration Studio</h3>
+      <p>Add pictures to your stories.</p>
+    </div>
+
+    <div class="studio-card" onclick="openStudio('bookshelf')">
+      <span>📚</span>
+      <h3>My Bookshelf</h3>
+      <p>Find your saved books.</p>
+    </div>
+
+    <div class="studio-card" onclick="openStudio('ideas')">
+      <span>🌟</span>
+      <h3>Story Ideas</h3>
+      <p>Discover story inspiration.</p>
+    </div>
+
+    <div class="studio-card" onclick="openStudio('export')">
+      <span>📄</span>
+      <h3>Book Exporter</h3>
+      <p>Print your finished book.</p>
+    </div>
+  </section>
+
+  <section id="workspace" hidden>
+    <button onclick="goHome()">← Back Home</button>
+    <h2 id="studio-title"></h2>
+    <div id="studio-content"></div>
+  </section>
+</main>
+
+<footer>
+  Made with 💗 and imagination.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
